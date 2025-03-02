@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_game_1/app/widgets/backend.dart';
+// import 'package:flutter_game_1/app/widgets/backend.dart';
 import 'package:flutter_game_1/app/widgets/dicer.dart';
-import '../widgets/dicer_container.dart';
+// import '../widgets/dicer_container.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
