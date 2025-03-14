@@ -1,8 +1,8 @@
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-
-import '../cubit/dicer_cubit.dart';
+import '../bloc/dicer_bloc.dart';
+// import '../cubit/dicer_cubit.dart';
 import 'dicer_view.dart';
 // import 'dicer_text.dart';
 class DicerButton extends StatelessWidget {
@@ -17,7 +17,8 @@ class DicerButton extends StatelessWidget {
             Align(
             alignment: Alignment.bottomCenter,
             child: FilledButton(
-              onPressed:  ()=> context.read<Dicer_cubit>().roll(),
+              // addding events to the bloc queue
+              onPressed:  ()=> context.read<DicerBloc>().add(Roll()),
               child: const Text('Roll dice')
               ),
           ),]

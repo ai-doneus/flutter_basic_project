@@ -3,8 +3,8 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_game_1/app/dicer/view/dicer_page.dart';
-
-import 'dicer/cubit/dicer_cubit.dart';
+import 'dicer/bloc/dicer_bloc.dart';
+// import 'dicer/cubit/dicer_cubit.dart';
 class MainApp extends StatelessWidget {
   const MainApp({super.key});
   final seedColor = Colors.blue;
@@ -12,7 +12,7 @@ class MainApp extends StatelessWidget {
   Widget build(BuildContext context) {
 
     return  BlocProvider(
-      create: (context) => Dicer_cubit(Random()),
+      create: (context) => DicerBloc(Random()),
       child: MaterialApp(
         title:"Dicer app",
         debugShowCheckedModeBanner: false,
