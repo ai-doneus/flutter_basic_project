@@ -11,21 +11,18 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 
-    return  BlocProvider(
-      create: (context) => DicerBloc(Random()),
-      child: MaterialApp(
-        title:"Dicer app",
-        debugShowCheckedModeBanner: false,
-        theme: ThemeData(useMaterial3: true,colorSchemeSeed: seedColor,brightness: Brightness.light,
-        // scaffoldBackgroundColor: Colors.white24
-        ),
-        darkTheme:ThemeData(useMaterial3: true,colorSchemeSeed: seedColor,brightness: Brightness.dark,
-        // scaffoldBackgroundColor: Colors.white24 
-        ),
-        themeMode: ThemeMode.system,
-        home: DicerButton(),
-        
+    return  MaterialApp(
+      title:"Dicer app",
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(useMaterial3: true,colorSchemeSeed: seedColor,brightness: Brightness.light,
+      // scaffoldBackgroundColor: Colors.white24
       ),
+      darkTheme:ThemeData(useMaterial3: true,colorSchemeSeed: seedColor,brightness: Brightness.dark,
+      // scaffoldBackgroundColor: Colors.white24 
+      ),
+      themeMode: ThemeMode.system,
+      home: TimerPageWidget(),
+      
     );
     
   }
